@@ -1,3 +1,7 @@
 My first project 
 
 git rm --cached <fileName> - delete file from repository then delete to local repository then code commit to remote repository
+git tag -a v1.0 -m "1st release" - is used to mark a specific point in your project’s history as a named release
+git tag - use for check version
+git show v1.0 - give description about corrosponded tag
+
